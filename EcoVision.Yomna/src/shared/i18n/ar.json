@@ -1,0 +1,105 @@
+{
+  "common": {
+    "needHelp": "تحتاج مساعدة؟",
+    "contactSupport": "تواصل مع الدعم",
+    "show": "إظهار",
+    "hide": "إخفاء"
+  },
+  "ui": {
+    "switchLanguage": "English",
+    "switchToLight": "التبديل إلى الوضع الفاتح",
+    "switchToDark": "التبديل إلى الوضع الداكن"
+  },
+  "auth": {
+    "login": {
+      "overline": "أهلاً بعودتك",
+      "title": "تسجيل الدخول",
+      "subtitle": "حرمك الجامعي. أثرك. كل شيء في مكان واحد.",
+      "email": "البريد الإلكتروني للعمل",
+      "emailPlaceholder": "you@university.edu",
+      "password": "كلمة المرور",
+      "passwordPlaceholder": "أدخل كلمة المرور",
+      "remember": "تذكرني",
+      "forgot": "نسيت كلمة المرور؟",
+      "submit": "تسجيل الدخول",
+      "newHere": "جديد على EcoVision؟",
+      "createAccount": "إنشاء حساب",
+      "secure": "وصول آمن لبيانات الكربون الخاصة بمنشأتك.",
+      "errors": {
+        "emailRequired": "أدخل البريد الإلكتروني للعمل",
+        "emailInvalid": "أدخل بريداً إلكترونياً صحيحاً",
+        "passwordRequired": "أدخل كلمة المرور"
+      }
+    },
+    "register": {
+  "title": "إنشاء حسابك",
+  "subtitle": "ابدأ في بناء منشأة أكثر استدامة.",
+  "fullName": "الاسم الكامل",
+  "fullNamePlaceholder": "أحمد محمد",
+  "phone": "رقم الهاتف",
+  "phonePlaceholder": "رقم الهاتف",
+  "email": "بريدك الإلكتروني",
+  "emailPlaceholder": "alex@greenfield.edu",
+  "password": "كلمة المرور",
+  "passwordPlaceholder": "أنشئ كلمة مرور قوية",
+  "passwordHint": "استخدم 8 أحرف على الأقل، بما فيها رقم.",
+  "confirmPassword": "تأكيد كلمة المرور",
+  "confirmPasswordPlaceholder": "أعد إدخال كلمة المرور",
+"terms": "أوافق على شروط الخدمة وسياسة الخصوصية.",
+  "submit": "متابعة",
+  "haveAccount": "لديك حساب بالفعل؟",
+  "signIn": "تسجيل الدخول",
+  "errors": {
+    "fullNameRequired": "أدخل اسمك الكامل",
+    "phoneRequired": "أدخل رقم الهاتف",
+    "phoneInvalid": "أدخل رقم هاتف صحيحاً",
+    "passwordShort": "استخدم 8 أحرف على الأقل",
+    "passwordNumber": "أضف رقماً واحداً على الأقل",
+    "confirmRequired": "أعد إدخال كلمة المرور",
+    "mismatch": "كلمتا المرور غير متطابقتين",
+    "termsRequired": "يجب الموافقة على الشروط للمتابعة"
+  }
+},
+"otp": {
+  "title": "أدخل رمز التحقق",
+  "subtitle": "تحقق من بريدك الإلكتروني من فضلك.",
+  "codeLabel": "أدخل الرمز",
+  "back": "العودة لتغيير البريد الإلكتروني",
+  "resend": "إعادة إرسال الرمز",
+  "submit": "إرسال",
+  "errors": {
+    "codeInvalid": "أدخل الرمز المكوّن من 5 أرقام"
+  }
+},
+"establishment": {
+  "title": "أخبرنا عن مكانك",
+  "subtitle": "بعض التفاصيل قد تساعدنا.",
+  "name": "اسم المنشأة",
+  "namePlaceholder": "جامعة جرينفيلد",
+  "type": "نوع المنشأة",
+  "types": {
+    "university": "حرم جامعي",
+    "school": "مدرسة",
+    "hospital": "مستشفى",
+    "office": "مبنى مكاتب",
+    "factory": "مصنع",
+    "other": "أخرى"
+  },
+  "city": "المدينة",
+  "cityPlaceholder": "القاهرة",
+  "area": "المساحة (م²)",
+  "areaPlaceholder": "24,000",
+  "occupants": "عدد الأفراد",
+  "occupantsPlaceholder": "1,200",
+  "submit": "إنشاء المنشأة",
+  "back": "العودة إلى الحساب",
+  "note": "يمكنك تعديل هذه البيانات من الإعدادات.",
+  "errors": {
+    "nameRequired": "أدخل اسم المنشأة",
+    "cityRequired": "أدخل المدينة",
+    "areaInvalid": "أدخل مساحة صحيحة",
+    "occupantsInvalid": "أدخل عدداً صحيحاً"
+  }
+}
+  }
+}

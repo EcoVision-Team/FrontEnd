@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "./themes/dark.css";
+@import "./themes/light.css";
+@import "./tokens.css";
+@layer base {
+  body {
+    @apply bg-canvas text-ink font-sans antialiased;
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 2px;
+  }
+}
+
+/* منع Chrome من تلوين الحقول بالأزرق عند الملء التلقائي */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--ink);
+  box-shadow: 0 0 0 1000px var(--field) inset;
+  transition: background-color 9999s ease-in-out 0s;
+}

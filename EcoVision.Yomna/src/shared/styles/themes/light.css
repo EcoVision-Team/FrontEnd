@@ -1,0 +1,25 @@
+[data-theme="light"] {
+  --canvas: #f7faf8;
+  --card: #eaecea;
+  --raised: #f1f6f3;
+  --field: #ffffff;
+  --line: #d5e2d9;
+  --line-control: #bbcec1;
+  --ink: #171c1a;
+  --muted: #52645b;
+  --brand: #087a54;
+  --brand-hover: #075e42;
+  --on-brand: #ffffff;
+  --electricity: #4e690d;
+  --water: #146498;
+  --danger: #9c3d38;
+  --wordmark: #087450;
+  --tint: #bbcec1;
+  --smoke-base: #c9cecb;
+
+  
+    --panel-from: rgb(187 206 193 / 0.12);
+--panel-to: rgb(219 230 222 / 0.15);
+  --divider-line: rgb(255 255 255 / 0.55);
+  --divider-glow: rgb(255 255 255 / 0.4);
+}

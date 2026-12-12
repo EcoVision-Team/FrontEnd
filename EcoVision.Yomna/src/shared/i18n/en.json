@@ -1,0 +1,105 @@
+{
+  "common": {
+    "needHelp": "Need help?",
+    "contactSupport": "Contact support",
+    "show": "Show",
+    "hide": "Hide"
+  },
+  "ui": {
+    "switchLanguage": "العربية",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "auth": {
+    "login": {
+      "overline": "Welcome back",
+      "title": "Sign in",
+      "subtitle": "Your campus. Your impact. All in one place.",
+      "email": "Work email",
+      "emailPlaceholder": "you@university.edu",
+      "password": "Password",
+      "passwordPlaceholder": "Enter your password",
+      "remember": "Remember me",
+      "forgot": "Forgot password?",
+      "submit": "Sign in",
+      "newHere": "New to EcoVision?",
+      "createAccount": "Create an account",
+      "secure": "Secure access to your establishment's carbon data.",
+      "errors": {
+        "emailRequired": "Enter your work email",
+        "emailInvalid": "Enter a valid email address",
+        "passwordRequired": "Enter your password"
+      }
+    },
+    "register": {
+  "title": "Create your account",
+  "subtitle": "Start building a more sustainable establishment.",
+  "fullName": "Full name",
+  "fullNamePlaceholder": "Alex Morgan",
+  "phone": "Phone number",
+  "phonePlaceholder": "Phone number",
+  "email": "Your email",
+  "emailPlaceholder": "alex@greenfield.edu",
+  "password": "Password",
+  "passwordPlaceholder": "Create a strong password",
+  "passwordHint": "Use at least 8 characters, including a number.",
+  "confirmPassword": "Confirm password",
+  "confirmPasswordPlaceholder": "Re-enter your password",
+  "terms": "I agree to the Terms of service and Privacy policy.",
+  "submit": "Continue",
+  "haveAccount": "Already have an account?",
+  "signIn": "Sign in",
+  "errors": {
+    "fullNameRequired": "Enter your full name",
+    "phoneRequired": "Enter your phone number",
+    "phoneInvalid": "Enter a valid phone number",
+    "passwordShort": "Use at least 8 characters",
+    "passwordNumber": "Include at least one number",
+    "confirmRequired": "Re-enter your password",
+    "mismatch": "Passwords don't match",
+    "termsRequired": "You need to accept the terms to continue"
+  }
+},
+"otp": {
+  "title": "Enter the verification code",
+  "subtitle": "Check your email, please.",
+  "codeLabel": "Enter the code",
+  "back": "Back to change e-mail",
+  "resend": "Resend the code",
+  "submit": "Submit",
+  "errors": {
+    "codeInvalid": "Enter the 5-digit code"
+  }
+},
+"establishment": {
+  "title": "Tell us about your space",
+  "subtitle": "A few details may help.",
+  "name": "Establishment name",
+  "namePlaceholder": "Greenfield University",
+  "type": "Establishment type",
+  "types": {
+    "university": "University campus",
+    "school": "School",
+    "hospital": "Hospital",
+    "office": "Office building",
+    "factory": "Factory",
+    "other": "Other"
+  },
+  "city": "City",
+  "cityPlaceholder": "Bengaluru",
+  "area": "Area (m²)",
+  "areaPlaceholder": "24,000",
+  "occupants": "Number of occupants",
+  "occupantsPlaceholder": "1,200",
+  "submit": "Create establishment",
+  "back": "Back to account",
+  "note": "You can update these details in Settings.",
+  "errors": {
+    "nameRequired": "Enter the establishment name",
+    "cityRequired": "Enter the city",
+    "areaInvalid": "Enter a valid area",
+    "occupantsInvalid": "Enter a valid number of occupants"
+  }
+}
+  }
+}

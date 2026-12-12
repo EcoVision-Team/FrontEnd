@@ -1,0 +1,29 @@
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-card: var(--card);
+  --color-raised: var(--raised);
+  --color-field: var(--field);
+  --color-line: var(--line);
+  --color-line-control: var(--line-control);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-brand: var(--brand);
+  --color-brand-hover: var(--brand-hover);
+  --color-on-brand: var(--on-brand);
+  --color-electricity: var(--electricity);
+  --color-water: var(--water);
+  --color-danger: var(--danger);
+  --color-wordmark: var(--wordmark);
+  --color-tint: var(--tint);
+
+  --font-sans: "Inter Variable", "Noto Sans Arabic Variable", system-ui, sans-serif;
+  --font-brand: "Holtwood One SC", serif;
+
+  --radius-compact: 4px;
+  --radius-control: 10px;
+  --radius-card: 12px;
+  --color-divider: var(--divider);
+  --color-panel-from: var(--panel-from);
+  --color-panel-to: var(--panel-to);
+  
+}

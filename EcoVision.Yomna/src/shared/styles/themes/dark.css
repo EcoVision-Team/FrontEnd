@@ -1,0 +1,26 @@
+:root,
+[data-theme="dark"] {
+  --canvas: #0d1110;
+  --card: #171c1a;
+  --raised: #1f2623;
+  --field: rgb(13 17 16 / 0.75);
+  --line: #2b3430;
+  --line-control: #2b3430;
+  --ink: #e8efeb;
+  --muted: #8b9a93;
+  --brand: #2ee59d;
+  --brand-hover: #22a170;
+  --on-brand: #0d1110;
+  --electricity: #f2c94c;
+  --water: #4db3ff;
+  --danger: #f28b82;
+  --wordmark: #0f9d8a;
+  --tint: #558378;
+    --smoke-base: #0d1110;
+
+    --field: #111514;
+  
+  --panel-from: rgb(85 131 120 / 0);
+  --panel-to: rgb(85 131 120 / 0.45);
+  --divider: rgb(255 255 255 / 0.2);
+}
