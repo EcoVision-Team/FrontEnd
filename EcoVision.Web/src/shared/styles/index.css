@@ -1,0 +1,37 @@
+@import './tokens.css';
+@import './themes/dark.css';
+@import './themes/light.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    border-color: var(--border-default);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--action-focus);
+    outline-offset: 2px;
+  }
+}
+
+.ecovision-shell-bg {
+  background-image: var(--bg-shell);
+}
+
+.ecovision-auth-panel-bg {
+  background-image: var(--bg-auth-panel);
+}

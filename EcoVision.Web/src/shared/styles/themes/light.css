@@ -1,0 +1,43 @@
+[data-theme='light'] {
+  color-scheme: light;
+
+  --bg-canvas: #f7faf8;
+  --bg-shell: linear-gradient(52.99deg, rgb(212, 214, 212) 22.99%, rgb(230, 232, 230) 158.88%);
+  --bg-auth-panel: linear-gradient(64.87deg, rgba(241, 246, 243, 0.85) 32.1%, rgba(219, 239, 228, 0.85) 139.11%);
+  --surface-card: #f7faf8;
+  --surface-raised: #f1f6f3;
+  --surface-input: #ffffff;
+  --surface-selected: #dbefe4;
+  --surface-sidebar: #fafdfa;
+
+  --border-default: #d5e2d9;
+  --border-control: #bbcec1;
+  --border-subtle: #dbe6de;
+  --border-topbar: #d5e2d9;
+
+  --text-primary: #171c1a;
+  --text-secondary: #52645b;
+  --text-on-accent: #ffffff;
+
+  --action-primary: #087a54;
+  --action-hover: #075e42;
+  --action-focus: #087450;
+
+  --status-success: #087450;
+  --status-success-surface: #d8f2e3;
+  --status-on-success-surface: #144b35;
+  --status-warning: #79520b;
+  --status-error: #9c3d38;
+  --status-alert-border: #9c3d38;
+
+  --data-electricity: #4e690d;
+  --data-electricity-series: #91ea58;
+  --data-water: #146498;
+  --data-water-series: #38bdf8;
+  --data-water-highlight: #237ab0;
+  --data-carbon: #087450;
+  --data-food: #934710;
+  --data-food-series: #ad581e;
+  --data-smoke: #506258;
+  --data-smoke-series: #667b70;
+}
